@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div id="stars"></div>
+
+    <!-- ========================== -->
+    <!-- PANTALLA 1 -->
+    <!-- ========================== -->
+
+    <section class="page active" id="page1">
+
+        <div class="center">
+
+            <h1>I made something for u...</h1>
+
+            <p class="subtitle">but first</p>
+
+            <button id="startBtn">
+                Next
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================== -->
+    <!-- PANTALLA 2 -->
+    <!-- ========================== -->
+
+    <section class="page" id="page2">
+
+        <div class="letter-card">
+
+            <h2>A little message</h2>
+
+            <div id="typedText"></div>
+
+            <button id="continueBtn" class="hidden">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================== -->
+    <!-- PANTALLA 3 -->
+    <!-- ========================== -->
+
+    <section class="page" id="page3">
+
+        <div class="invite">
+
+            <img
+                src="invitacion.png"
+                id="inviteImage"
+                alt="Invitation">
+
+            <button id="yesBtn">
+                SIII QUIERO
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================== -->
+    <!-- FINAL -->
+    <!-- ========================== -->
+
+    <section class="page" id="page4">
+
+        <div class="center">
+
+            <h1>❤️</h1>
+
+            <h2>LOVE YA!</h2>
+
+            <p>
+
+                I promise it'll be worth it
+
+                <br><br>
+
+                I can't wait to see you.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================== -->
+    <!-- TEXTO DE LA CARTA -->
+    <!-- ========================== -->
+
+    <script>
+
+const letter = `He estado pensando en lo que pasó y quería disculparme si en algún momento te hice sentir incómoda.
+
+De verdad no era mi intención, y me importa mucho que conmigo puedas sentirte tranquila y segura. Nunca quisiera ponerte en una situación donde no te sintieras bien o en confianza conmigo.
+
+Respeto totalmente tus tiempos, tus límites y lo que necesites, y no quiero que te sientas presionada en ningún momento.
+
+Si algo de lo que dije no sonó de la mejor manera, lo siento.
+
+Solo quiero que poco a poco puedas sentirte cómoda conmigo y que no solo conozcas mis intenciones, sino que realmente puedas sentirlas.
+
+Espero que esta invitación pueda compensar un poco lo que pasó y que podamos compartir un momento bonito.
+
+— A 🤍`;
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
